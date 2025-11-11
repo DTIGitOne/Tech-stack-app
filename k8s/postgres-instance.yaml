@@ -1,0 +1,23 @@
+apiVersion: "acid.zalan.do/v1"
+kind: postgresql
+metadata:
+  name: task-db
+  namespace: default
+spec:
+  teamId: "multitenant"
+  volume:
+    size: 5Gi
+  numberOfInstances: 2
+  users:
+    taskuser: []
+  databases:
+    tasks: taskuser
+  postgresql:
+    version: "15"
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      cpu: 500m
+      memory: 512Mi

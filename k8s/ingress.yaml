@@ -1,0 +1,32 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: multitenant-ingress
+  namespace: default
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
+spec:
+  rules:
+  - http:
+      paths:
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: frontend
+            port:
+              number: 80
+      - path: /api/express
+        pathType: Prefix
+        backend:
+          service:
+            name: express-api
+            port:
+              number: 80
+      - path: /api/laravel
+        pathType: Prefix
+        backend:
+          service:
+            name: laravel-api
+            port:
+              number: 80

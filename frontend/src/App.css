@@ -1,0 +1,115 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #66A52B 0%, #C0DEA7 100%);
+}
+
+.App-header {
+  padding: 20px;
+  color: white;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.control-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.control-group label {
+  font-weight: bold;
+}
+
+.control-group select {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: none;
+  font-size: 14px;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.task-form input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  min-width: 200px;
+}
+
+.task-form button {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.task-form button:hover {
+  background: #45a049;
+}
+
+.tasks {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.task {
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.task-content {
+  text-align: left;
+  flex: 1;
+}
+
+.task h3 {
+  margin: 0 0 5px 0;
+  font-size: 18px;
+}
+
+.task p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.task button {
+  padding: 8px 16px;
+  border-radius: 5px;
+  border: none;
+  background: #f44336;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.task button:hover {
+  background: #da190b;
+}
